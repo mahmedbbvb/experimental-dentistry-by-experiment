@@ -356,3 +356,7 @@ body.is-locked{overflow:hidden}
   main{width:100%; margin-inline:0; justify-self:stretch}
   .expcards{grid-template-columns:1fr 1fr 1fr}
 }
+
+/* ---------- link back to the subject hub ---------- */
+.foot-btn.hub{color:var(--accent); border-color:#a7f3d0; background:#ecfdf5; text-decoration:none}
+.foot-btn.hub:active{background:#d1fae5}
